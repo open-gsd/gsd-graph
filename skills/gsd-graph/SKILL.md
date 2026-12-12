@@ -14,6 +14,13 @@ GSD > GRAPH
 
 `@opengsd/gsd-graph` builds a local knowledge graph from project docs (not plain RAG). Store: `.gsd-graph/graph.v1.json`.
 
+## Marketplace installs
+
+For an MCP server installed as a plugin, pass the **absolute path** of the
+current project's `.gsd-graph` directory as `dir` to Graph tools. Some hosts
+start the server inside the plugin package. Never use that directory as the
+project store. If the index is missing, ask before enabling a new project.
+
 ## Graph-first routing (IMPORTANT)
 
 When this project has a graph store, route questions about the project THROUGH THE GRAPH before re-reading `.planning/`, `docs/`, or README files — that is the entire token-savings point of the tool.
