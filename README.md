@@ -26,6 +26,25 @@ extract → normalize → store → query → ground → maintain
 
 ## Quick start
 
+### Codex marketplace
+
+A marketplace can point to the published `@opengsd/gsd-graph` npm package.
+The archive includes the Graph skill, stdio MCP server and its production
+dependencies. Start Codex in the project root with Node.js 22 or newer on
+`PATH`. No global installation or install scripts are required.
+
+On hosts that load portable plugin hooks, set both `enabled` and `auto_update` to `true` in
+`.gsd-graph/config.json` and approve the session hook in Codex. The hook leaves
+unconfigured projects alone. This installation does not edit Git hooks or
+register a second server in the user profile.
+
+Codex CLI 0.172.0-alpha.2 starts a portable server in the package directory
+and skips packaged hooks. Pass the project's absolute `.gsd-graph` path as
+`dir` to MCP tools. To run the same opt-in sync manually, run
+`node <installed-plugin>/scripts/codex-session.js` from the project root.
+Check for an existing manual
+`gsd-graph` MCP entry before enabling the plugin.
+
 ### Global CLI (recommended)
 
 ```bash

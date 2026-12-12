@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gsd-graph",
+  "description": "Build and query a local knowledge graph of project documents with source citations.",
+  "repository": "https://github.com/open-gsd/gsd-graph",
+  "license": "MIT"
+}
